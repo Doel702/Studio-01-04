@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650" role="img" aria-labelledby="title desc">
+<title id="title">THE HUNTING GROUND three-panel storyboard</title>
+<desc id="desc">Three illustrated scenes: survivors enter a dark forest, a survivor repairs a generator, and a frightened survivor hears a deceptive call from The Mimic.</desc>
+<defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#27333a"/></linearGradient>
+ <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#9ba6a5" stop-opacity=".05"/><stop offset="1" stop-color="#b8c0b9" stop-opacity=".3"/></linearGradient>
+</defs>
+<rect width="1500" height="650" fill="#0b0d12"/>
+<g font-family="Arial, sans-serif">
+<!-- panel 1 -->
+<g transform="translate(25 25)">
+<rect width="465" height="600" rx="18" fill="#191e27" stroke="#65404a" stroke-width="3"/>
+<rect x="12" y="12" width="441" height="280" rx="12" fill="url(#night)"/>
+<path d="M12 230L80 75L115 230L165 45L210 230L270 65L320 230L380 55L453 230V292H12Z" fill="#101711"/>
+<path d="M12 230L80 75L115 230M165 45L210 230M270 65L320 230M380 55L453 230" stroke="#52615b" stroke-width="8" fill="none"/>
+<path d="M12 240Q230 195 453 240V292H12Z" fill="url(#mist)"/>
+<g fill="#d9d8c8"><circle cx="190" cy="190" r="8"/><circle cx="230" cy="185" r="8"/><circle cx="270" cy="195" r="8"/><circle cx="310" cy="190" r="8"/></g>
+<g stroke="#d9d8c8" stroke-width="6" stroke-linecap="round"><path d="M190 200v35m0-22l-13 15m13-15l12 15M230 195v40m0-25l-13 15m13-15l12 15M270 205v30m0-20l-12 12m12-12l12 12M310 200v35m0-22l-12 15m12-15l12 15"/></g>
+<text x="24" y="330" fill="#ff7783" font-size="23" font-weight="bold">1. OPENING — ENTER THE WOODS</text>
+<text x="24" y="375" fill="#f1eeee" font-size="19">Action: Four survivors enter an</text><text x="24" y="402" fill="#f1eeee" font-size="19">abandoned forest.</text>
+<text x="24" y="455" fill="#ffb4bb" font-size="18" font-weight="bold">CHOICE</text><text x="24" y="483" fill="#e1dadd" font-size="18">Stay together or split up?</text>
+<text x="24" y="535" fill="#ffb4bb" font-size="18" font-weight="bold">RESULT</text><text x="24" y="563" fill="#e1dadd" font-size="18">Search faster, but risk more fear.</text>
+</g>
+<!-- panel 2 -->
+<g transform="translate(518 25)">
+<rect width="465" height="600" rx="18" fill="#191e27" stroke="#65404a" stroke-width="3"/>
+<rect x="12" y="12" width="441" height="280" rx="12" fill="url(#night)"/>
+<path d="M12 235H453V292H12Z" fill="#222b2c"/>
+<rect x="255" y="160" width="125" height="88" rx="10" fill="#343b3c" stroke="#a4a69b" stroke-width="4"/>
+<circle cx="290" cy="205" r="18" fill="#15191b" stroke="#d0a65c" stroke-width="5"/><path d="M315 180h42v15h-42zM315 210h42v8h-42z" fill="#8e9b8e"/>
+<circle cx="175" cy="170" r="17" fill="#d0b29a"/><path d="M157 190h38v65h-38z" fill="#647b87"/><path d="M164 250l-10 28m28-28l10 28M157 205l-25 24m63-24l20 22" stroke="#d0b29a" stroke-width="9" stroke-linecap="round"/>
+<path d="M105 120q-25 -25 -50 0M115 105q-35 -40 -70 0" fill="none" stroke="#ff747f" stroke-width="4" stroke-linecap="round"/>
+<text x="24" y="330" fill="#ff7783" font-size="23" font-weight="bold">2. GAMEPLAY — REPAIR OR HIDE?</text>
+<text x="24" y="375" fill="#f1eeee" font-size="19">Action: A survivor repairs a</text><text x="24" y="402" fill="#f1eeee" font-size="19">generator and hears footsteps.</text>
+<text x="24" y="455" fill="#ffb4bb" font-size="18" font-weight="bold">CHOICE</text><text x="24" y="483" fill="#e1dadd" font-size="18">Continue working or hide?</text>
+<text x="24" y="535" fill="#ffb4bb" font-size="18" font-weight="bold">RESULT</text><text x="24" y="563" fill="#e1dadd" font-size="18">Progress or safety; sound may be fake.</text>
+</g>
+<!-- panel 3 -->
+<g transform="translate(1011 25)">
+<rect width="465" height="600" rx="18" fill="#191e27" stroke="#65404a" stroke-width="3"/>
+<rect x="12" y="12" width="441" height="280" rx="12" fill="url(#night)"/>
+<path d="M12 238L85 60L135 238L220 35L285 238L365 55L453 238V292H12Z" fill="#101711"/>
+<path d="M12 238L85 60L135 238M220 35L285 238M365 55L453 238" stroke="#52615b" stroke-width="8" fill="none"/>
+<path d="M320 110q35 -45 70 0l-10 92h-50z" fill="#15171b" stroke="#d64b5b" stroke-width="4"/>
+<ellipse cx="355" cy="115" rx="24" ry="31" fill="#d2cbc2"/><path d="M338 105l17-10 17 10-4 24-13 12-13-12z" fill="#25252a"/><circle cx="347" cy="112" r="3" fill="#ff364e"/><circle cx="363" cy="112" r="3" fill="#ff364e"/>
+<circle cx="150" cy="185" r="16" fill="#d0b29a"/><path d="M132 204h38v58h-38z" fill="#8c6672"/><path d="M138 258l-12 25m28-25l12 25" stroke="#d0b29a" stroke-width="8" stroke-linecap="round"/>
+<path d="M185 130q25-25 50 0M190 112q35-40 70 0" fill="none" stroke="#ff747f" stroke-width="4"/>
+<text x="24" y="330" fill="#ff7783" font-size="23" font-weight="bold">3. EXCITING — THE FAKE CALL</text>
+<text x="24" y="375" fill="#f1eeee" font-size="19">Action: A voice calls for help.</text><text x="24" y="402" fill="#f1eeee" font-size="19">The Mimic may be imitating a teammate.</text>
+<text x="24" y="455" fill="#ffb4bb" font-size="18" font-weight="bold">CHOICE</text><text x="24" y="483" fill="#e1dadd" font-size="18">Run over, investigate, or hide?</text>
+<text x="24" y="535" fill="#ffb4bb" font-size="18" font-weight="bold">RESULT</text><text x="24" y="563" fill="#e1dadd" font-size="18">A careful choice may avoid an ambush.</text>
+</g>
+</g>
+</svg>
