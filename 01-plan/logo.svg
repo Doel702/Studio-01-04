@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Dead Signal Interactive logo</title>
+<desc id="desc">A glowing red eye inside broken radio signal rings, above the studio name Dead Signal Interactive.</desc>
+<defs>
+  <radialGradient id="bg"><stop offset="0" stop-color="#24252b"/><stop offset="1" stop-color="#08090d"/></radialGradient>
+  <linearGradient id="red" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ff6666"/><stop offset="1" stop-color="#a80019"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="520" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#9b1d2d" stroke-width="8" stroke-linecap="round" opacity=".85">
+ <path d="M290 155 Q450 15 610 155"/><path d="M330 185 Q450 85 570 185"/>
+ <path d="M290 155 L255 128 M610 155 L645 128"/>
+ <path d="M265 215 Q450 340 635 215"/>
+</g>
+<g filter="url(#glow)">
+ <path d="M330 205 Q450 95 570 205 Q450 315 330 205Z" fill="#15151a" stroke="url(#red)" stroke-width="9"/>
+ <ellipse cx="450" cy="205" rx="34" ry="54" fill="url(#red)"/>
+ <circle cx="450" cy="205" r="13" fill="#09090c"/>
+ <path d="M450 150 L450 260" stroke="#ff9b9b" stroke-width="3" opacity=".65"/>
+</g>
+<path d="M210 350 H690" stroke="#6c1a27" stroke-width="2"/>
+<text x="450" y="405" text-anchor="middle" fill="#f3eeee" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" letter-spacing="5">DEAD SIGNAL</text>
+<text x="450" y="450" text-anchor="middle" fill="#c9bfc1" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="9">INTERACTIVE</text>
+<text x="450" y="490" text-anchor="middle" fill="#e45b68" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">SOMETHING IS WATCHING.</text>
+</svg>
