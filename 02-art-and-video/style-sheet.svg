@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">THE HUNTING GROUND visual style sheet</title>
+<desc id="desc">Cinematic realism art direction guide with color palette, typography, lighting, character, environment, and interface rules.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202a29"/><stop offset=".55" stop-color="#11171a"/><stop offset="1" stop-color="#080a0d"/></linearGradient>
+ <linearGradient id="red" x2="1"><stop stop-color="#a51f2d"/><stop offset="1" stop-color="#f04b55"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1400" height="1000" fill="url(#bg)"/>
+<circle cx="1130" cy="160" r="150" fill="#8b1824" opacity=".12" filter="url(#soft)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="70" y="85" fill="#f5f1ed" font-size="48" font-weight="800" letter-spacing="3">THE HUNTING GROUND</text>
+ <text x="72" y="125" fill="#ed5963" font-size="19" letter-spacing="5">CINEMATIC REALISM · VISUAL STYLE GUIDE</text>
+ <text x="72" y="165" fill="#c3ceca" font-size="17">DEAD SIGNAL INTERACTIVE  /  “SOMETHING IS WATCHING.”</text>
+ <path d="M70 195H1330" stroke="#53615c" stroke-width="2"/>
+ <text x="70" y="245" fill="#ff727b" font-size="22" font-weight="bold" letter-spacing="2">01 / COLOR PALETTE</text>
+ <g>
+  <rect x="70" y="270" width="190" height="100" rx="10" fill="#090c10"/><text x="70" y="400" fill="#f3eeee" font-size="17">Night Black</text><text x="70" y="425" fill="#aab4b0" font-size="15">#090C10</text>
+  <rect x="285" y="270" width="190" height="100" rx="10" fill="#1d302b"/><text x="285" y="400" fill="#f3eeee" font-size="17">Forest Green</text><text x="285" y="425" fill="#aab4b0" font-size="15">#1D302B</text>
+  <rect x="500" y="270" width="190" height="100" rx="10" fill="#394342"/><text x="500" y="400" fill="#f3eeee" font-size="17">Weathered Gray</text><text x="500" y="425" fill="#aab4b0" font-size="15">#394342</text>
+  <rect x="715" y="270" width="190" height="100" rx="10" fill="#b9b8a8"/><text x="715" y="400" fill="#f3eeee" font-size="17">Fog Gray</text><text x="715" y="425" fill="#aab4b0" font-size="15">#B9B8A8</text>
+  <rect x="930" y="270" width="190" height="100" rx="10" fill="#c52c3c"/><text x="930" y="400" fill="#f3eeee" font-size="17">Warning Red</text><text x="930" y="425" fill="#aab4b0" font-size="15">#C52C3C</text>
+  <rect x="1145" y="270" width="185" height="100" rx="10" fill="#f1eee8"/><text x="1145" y="400" fill="#f3eeee" font-size="17">Text White</text><text x="1145" y="425" fill="#aab4b0" font-size="15">#F1EEE8</text>
+ </g>
+ <path d="M70 455H1330" stroke="#53615c" stroke-width="1"/>
+ <text x="70" y="505" fill="#ff727b" font-size="22" font-weight="bold" letter-spacing="2">02 / TYPOGRAPHY & INTERFACE</text>
+ <text x="70" y="560" fill="#f5f1ed" font-size="38" font-weight="800" letter-spacing="2">HEADLINES: BOLD, CONDENSED SANS-SERIF</text>
+ <text x="70" y="600" fill="#d2d8d3" font-size="23">Body text: clean sans-serif, high contrast, short instructions.</text>
+ <rect x="70" y="630" width="370" height="72" rx="8" fill="#171e21" stroke="#d33b49" stroke-width="2"/>
+ <text x="95" y="674" fill="#f6eeee" font-size="20" font-weight="bold">CONTINUE</text>
+ <rect x="460" y="630" width="370" height="72" rx="8" fill="#171e21" stroke="#697772" stroke-width="2"/>
+ <text x="485" y="674" fill="#e6e8e4" font-size="20" font-weight="bold">SETTINGS</text>
+ <text x="870" y="656" fill="#f16b75" font-size="17" font-weight="bold">FEEDBACK RULE</text><text x="870" y="685" fill="#d2d8d3" font-size="17">Use red for danger, warnings, and key actions only.</text>
+ <path d="M70 735H1330" stroke="#53615c" stroke-width="1"/>
+ <text x="70" y="785" fill="#ff727b" font-size="22" font-weight="bold" letter-spacing="2">03 / ART DIRECTION RULES</text>
+ <g fill="#d9dfda" font-size="18">
+  <text x="70" y="830">• Realistic 3D materials, believable proportions, worn surfaces.</text>
+  <text x="70" y="865">• Fog, moonlight, practical lamps, deep shadows; keep subjects readable.</text>
+  <text x="70" y="900">• The Mimic: tall, unsettling silhouette, cracked pale mask, restrained red details.</text>
+  <text x="70" y="935">• Survivor: practical outdoor clothing, backpack, flashlight, readable silhouette.</text>
+  <text x="735" y="830">• Environments: remote pine forest, abandoned structures, damp ground.</text>
+  <text x="735" y="865">• Camera: cinematic wide shots for places, over-the-shoulder for play.</text>
+  <text x="735" y="900">• UI: compact dark panels, white labels, red danger indicators.</text>
+  <text x="735" y="935">• Keep character appearance, palette, and lighting consistent in every asset.</text>
+ </g>
+ <text x="70" y="980" fill="#f16b75" font-size="15" letter-spacing="3">CONCEPT ART ONLY · NOT A PLAYABLE GAME</text>
+</g>
+</svg>
