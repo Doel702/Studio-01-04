@@ -57,7 +57,7 @@ This is a simple break-even estimate: total project cost ÷ money retained per c
 | Lower-price comparison, same fee | $14.99 | 12% | $13.19 | **12,049** |
 | Worse case — discounted price and higher fee stress test | $14.99 | 30% | $10.49 | **15,147** |
 
-The 30% line is a stress-test assumption, **not** the selected Epic fee. It illustrates how a lower realized price and a larger platform cut increase the number of buyers needed. Each result excludes taxes, refunds, regional pricing, sale discounts beyond the lower-price case, payment-processing adjustments, and any publisher share. Real take-home would vary. These are copies needed to recover the estimated project budget, not a sales forecast or a promise of profit.
+The break-even counts use the exact unrounded per-sale amounts ($17.5912, $13.1912, and $10.493) before rounding the copy count up; the table rounds per-sale amounts to cents for readability. The 30% line is a stress-test assumption, **not** the selected Epic fee. It illustrates how a lower realized price and a larger platform cut increase the number of buyers needed. Each result excludes taxes, refunds, regional pricing, sale discounts beyond the lower-price case, payment-processing adjustments, and any publisher share. Real take-home would vary. These are copies needed to recover the estimated project budget, not a sales forecast or a promise of profit.
 
 ## What the numbers mean
 
