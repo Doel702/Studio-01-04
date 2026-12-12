@@ -58,7 +58,7 @@ The press sheet and standalone store-page visual are SVG image files. No MP4 is 
 
 The non-video visual, screen, thumbnail, and sales-material concepts are complete. The MP4 is intentionally omitted at the user's direction. CapCut previously blocked video generation because the current membership does not cover that generation; no generation completed.
 
-The original assignment also calls for showing the video and store page to a classmate, recording answers to “What does the player do in this game?” and “Why would you try it?”, and making one evidence-based revision. No classmate answers have been supplied, and none may be invented. Since the video is omitted, do not claim that the original paired video-and-store-page feedback step is complete. If the user later provides real feedback or changes the video direction, update the status accurately.
+The user has supplied one freeform classmate comment, recorded in [classmate-feedback.md](https://github.com/Doel702/Studio-01-04/blob/main/02-art-and-video/classmate-feedback.md): “I think the game looks really cool and I like the concept, but I would try to show some sort of gameplay so we can see how the game runs.” In response, both store-page versions now include a clearly labeled three-step concept game flow. The exact answers to the assignment’s two prompt questions were not separately supplied. Since the video is omitted, do not claim that the original paired video-and-store-page feedback test is complete.
 
 ## Continue from here
 
