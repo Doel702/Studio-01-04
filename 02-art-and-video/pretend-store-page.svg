@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1900" viewBox="0 0 1200 1900" role="img" aria-labelledby="title desc">
+<title id="title">THE HUNTING GROUND — Concept Store Page</title>
+<desc id="desc">A store-page concept for a fictional PC survival horror game by Dead Signal Interactive. The video preview is omitted from this submission.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#11191a"/><stop offset="1" stop-color="#090c10"/></linearGradient>
+  <linearGradient id="hero" x2="0" y2="1"><stop stop-color="#263831"/><stop offset="1" stop-color="#090c10"/></linearGradient>
+  <radialGradient id="moon"><stop stop-color="#dce0d0" stop-opacity=".85"/><stop offset="1" stop-color="#b9b8a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="1900" fill="url(#bg)"/>
+<text x="60" y="58" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">DEAD SIGNAL INTERACTIVE <tspan fill="#53615c">/</tspan> PC CONCEPT STORE</text>
+<rect x="48" y="90" width="1104" height="594" rx="18" fill="url(#hero)" stroke="#394342" stroke-width="2"/>
+<circle cx="940" cy="225" r="105" fill="url(#moon)"/>
+<circle cx="940" cy="225" r="43" fill="#b9b8a8" opacity=".62"/>
+<path d="M48 570 Q245 520 414 580 T790 555 T1152 565 V684 H48Z" fill="#0c1212"/>
+<g fill="#15251f">
+<path d="M70 584l46-210 46 210zM148 590l60-264 60 264zM245 580l43-196 43 196zM355 590l58-249 58 249zM468 585l49-220 49 220zM584 588l65-286 65 286zM700 580l50-218 50 218zM814 584l63-270 63 270zM940 580l53-235 53 235zM1048 590l58-259 58 259z"/>
+</g>
+<g fill="#090c10">
+<path d="M650 625 676 492l26 133zM715 625 749 465l34 160zM807 625 829 518l22 107zM923 625 958 477l35 148zM1025 625 1054 503l29 122z"/>
+</g>
+<g fill="#151819" stroke="#b9b8a8" stroke-opacity=".22">
+<circle cx="766" cy="536" r="13"/><path d="M753 551h26l10 65h-47zM755 614l-12 38h14l16-36 12 36h14l-8-39z"/>
+<circle cx="823" cy="550" r="11"/><path d="M811 563h24l8 55h-42zM813 615l-10 34h13l14-31 12 31h13l-8-35z"/>
+<circle cx="872" cy="545" r="12"/><path d="M860 558h25l9 59h-44zM862 615l-10 35h13l15-32 12 32h13l-8-36z"/>
+</g>
+<g>
+<path d="M1020 438q19-37 44 0l-7 47h-31z" fill="#222b29" stroke="#c52c3c" stroke-width="3"/>
+<path d="M1014 482q31-16 61 0l33 143h-120z" fill="#111719" stroke="#53615c" stroke-width="3"/>
+<path d="m1034 450 17 8 15-8-3 23-13 11-13-11z" fill="#c8c8b9" stroke="#f1eee8"/>
+<path d="m1041 465 7 3 7-3" fill="none" stroke="#c52c3c" stroke-width="3"/>
+<path d="m1026 625-14 44h18l19-40 15 40h20l-13-44z" fill="#0c1011"/>
+</g>
+<rect x="78" y="142" width="10" height="80" fill="#c52c3c"/>
+<text x="112" y="170" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">ASYMMETRICAL SURVIVAL HORROR</text>
+<text x="108" y="256" fill="#f1eee8" font-family="Arial,sans-serif" font-size="72" font-weight="900">THE HUNTING</text>
+<text x="108" y="335" fill="#c52c3c" font-family="Arial,sans-serif" font-size="78" font-weight="900">GROUND</text>
+<text x="112" y="382" fill="#d8d9d0" font-family="Arial,sans-serif" font-size="24" letter-spacing="4">“SOMETHING IS WATCHING.”</text>
+<rect x="108" y="421" width="326" height="54" rx="6" fill="#c52c3c"/>
+<text x="271" y="456" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">PC CONCEPT • 1 HUNTER VS. 4</text>
+<text x="60" y="744" fill="#f1eee8" font-family="Arial,sans-serif" font-size="37" font-weight="700">Survive the sound. Fear the silence.</text>
+<text x="60" y="800" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="23">Four survivors are trapped in a remote wilderness. Restore power, search abandoned places,</text>
+<text x="60" y="836" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="23">and find a way out while one hunter learns your patterns. The Mimic steals footsteps and</text>
+<text x="60" y="872" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="23">imitates calls for help. When fear rises, breathing may give you away.</text>
+<rect x="60" y="930" width="1080" height="112" rx="12" fill="#141d1b" stroke="#394342"/>
+<text x="90" y="974" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">GENRE</text>
+<text x="90" y="1012" fill="#f1eee8" font-family="Arial,sans-serif" font-size="22">Psychological survival horror</text>
+<text x="565" y="974" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">MATCH</text>
+<text x="565" y="1012" fill="#f1eee8" font-family="Arial,sans-serif" font-size="22">1 hunter vs. 4 survivors</text>
+<text x="900" y="974" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">PLATFORM</text>
+<text x="900" y="1012" fill="#f1eee8" font-family="Arial,sans-serif" font-size="22">PC</text>
+<text x="60" y="1110" fill="#c52c3c" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">THREE REASONS TO PLAY</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="1140" width="340" height="245" rx="12" fill="#121a19" stroke="#394342"/>
+<text x="88" y="1190" fill="#c52c3c" font-size="16" font-weight="700" letter-spacing="2">01 / FEAR MATTERS</text>
+<text x="88" y="1240" fill="#f1eee8" font-size="24" font-weight="700">Being alone has a cost.</text>
+<text x="88" y="1285" fill="#c6cbc3" font-size="19">Isolation raises fear, and loud</text>
+<text x="88" y="1316" fill="#c6cbc3" font-size="19">breathing can reveal your location.</text>
+<rect x="430" y="1140" width="340" height="245" rx="12" fill="#121a19" stroke="#394342"/>
+<text x="458" y="1190" fill="#c52c3c" font-size="16" font-weight="700" letter-spacing="2">02 / SOUND DECEIVES</text>
+<text x="458" y="1240" fill="#f1eee8" font-size="24" font-weight="700">Listen before you run.</text>
+<text x="458" y="1285" fill="#c6cbc3" font-size="19">Fake footsteps and familiar calls</text>
+<text x="458" y="1316" fill="#c6cbc3" font-size="19">force you to question each clue.</text>
+<rect x="800" y="1140" width="340" height="245" rx="12" fill="#121a19" stroke="#394342"/>
+<text x="828" y="1190" fill="#c52c3c" font-size="16" font-weight="700" letter-spacing="2">03 / TEAMWORK COSTS</text>
+<text x="828" y="1240" fill="#f1eee8" font-size="24" font-weight="700">Stay close or split up.</text>
+<text x="828" y="1285" fill="#c6cbc3" font-size="19">Group up to manage fear—or</text>
+<text x="828" y="1316" fill="#c6cbc3" font-size="19">divide tasks to move faster.</text>
+</g>
+<rect x="60" y="1430" width="1080" height="170" rx="12" fill="#0d1313" stroke="#53615c"/>
+<text x="90" y="1476" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PLANNED FEATURES</text>
+<text x="90" y="1525" fill="#f1eee8" font-family="Arial,sans-serif" font-size="21">Fear System • deceptive audio tracking • objectives and escape • hunter abilities</text>
+<text x="90" y="1565" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">Video preview not included in this concept packet.</text>
+<line x1="60" y1="1660" x2="1140" y2="1660" stroke="#394342" stroke-width="2"/>
+<text x="60" y="1712" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">DEAD SIGNAL INTERACTIVE  •  CONCEPT ONLY  •  NOT A PLAYABLE GAME</text>
+<text x="60" y="1755" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17">Press contact placeholder: press@example.invalid</text>
+<text x="60" y="1830" fill="#53615c" font-family="Arial,sans-serif" font-size="15">STORE PAGE VISUAL MOCKUP / PC / SURVIVAL HORROR</text>
+</svg>
