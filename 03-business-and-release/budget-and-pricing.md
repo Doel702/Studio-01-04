@@ -34,6 +34,26 @@ Labor: $9,000 + $58,500 + $23,100 + $7,040 + $7,040 + $4,200 + $2,200 + $14,400 
 
 Total: $125,480 labor + $19,000 non-labor + $14,448 reserve = **$158,928**.
 
+## First funding milestone
+
+The recommended first commitment is a **four-week, five-person prototype test** with a **$13,156 estimated cap**. This amount is included in the $158,928 full-plan estimate, not added to it.
+
+| Prototype role/cost | Estimate | Calculation |
+|---|---:|---|
+| Game designer | $1,200 | 40h × $30/h |
+| Programmer | $7,200 | 160h × $45/h |
+| 3D artist/animator | $700 | 20h × $35/h |
+| Sound designer | $640 | 20h × $32/h |
+| QA tester | $880 | 40h × $22/h |
+| Producer/project manager | $640 | 20h × $32/h |
+| **Prototype labor** | **$11,260** | 300 hours |
+| Prototype test/build services | $700 | Allocated from the software/testing lines above |
+| Prototype subtotal | $11,960 | |
+| Prototype reserve | $1,196 | 10% × $11,960; allocated from the full-plan reserve |
+| **Prototype cap** | **$13,156** | Included in the full-plan total |
+
+The 300 prototype hours are a subset of the scheduled 3,500 hours. This milestone uses one graybox map, one generator objective, a basic Fear meter, and a small set of real/fake sounds. It tests one match with one hunter and four survivors. Funding for the rest of production should wait until the studio reviews the pre-agreed test signals in team-schedule-and-risks.md and decides whether the core loop merits the next milestone.
+
 ## Store and fee assumption
 
 Selected store: **Epic Games Store**. The user's requested planning assumption is a flat **12% store share** on every sale. This keeps the classroom math simple and is conservative for a small title: Epic's current published terms give developers 100% of the first $1 million in annual net revenue per product, then use the standard 88/12 share above that threshold. The model below still uses 12% from the first sale, per the chosen assumption. See [Epic's revenue-share terms](https://store.epicgames.com/distribution/revenue-programs/revenue-share/).
