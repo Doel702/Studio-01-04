@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1880" viewBox="0 0 1200 1880" role="img" aria-labelledby="title desc">
+<title id="title">THE HUNTING GROUND — Priced Store Page Concept</title>
+<desc id="desc">A pretend Epic Games Store page concept for a PC psychological survival horror game, priced at $19.99. The gameplay flow is illustrative only; no video is included.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1d302b"/><stop offset=".55" stop-color="#101816"/><stop offset="1" stop-color="#090c10"/></linearGradient><radialGradient id="moon"><stop stop-color="#e1e1d2" stop-opacity=".9"/><stop offset="1" stop-color="#b9b8a8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="1880" fill="url(#bg)"/>
+<text x="58" y="60" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">DEAD SIGNAL INTERACTIVE  /  PC GAME CONCEPT</text>
+<rect x="48" y="92" width="1104" height="520" rx="18" fill="#0b1010" stroke="#53615c" stroke-width="2"/>
+<circle cx="925" cy="236" r="132" fill="url(#moon)"/><circle cx="925" cy="236" r="48" fill="#c4c8b9" opacity=".72"/>
+<path d="M48 500q170-70 335 0t340-4t429 4v112H48z" fill="#0a0f0e"/>
+<g fill="#172720"><path d="M80 520l52-240 52 240zM180 520l55-276 55 276zM300 520l52-226 52 226zM430 520l62-287 62 287zM560 520l55-235 55 235zM700 520l68-300 68 300zM840 520l50-215 50 215zM1010 520l58-260 58 260z"/></g>
+<g fill="#080b0c"><path d="M740 548 775 390l35 158zM850 548 880 414l30 134zM970 548 1000 375l30 173z"/></g>
+<path d="M951 373q27-50 54 0l-8 60h-39z" fill="#28312e" stroke="#c52c3c" stroke-width="3"/>
+<path d="M932 432q48-22 91 0l35 116H902z" fill="#121718" stroke="#53615c" stroke-width="3"/>
+<path d="m960 394 18 9 18-9-4 27-14 12-14-12z" fill="#c8c9bc" stroke="#f1eee8" stroke-width="2"/>
+<path d="m967 411 10 3 10-3" fill="none" stroke="#c52c3c" stroke-width="3"/>
+<g fill="#121718" stroke="#b9b8a8" stroke-opacity=".4"><circle cx="696" cy="472" r="12"/><path d="M683 485h26l10 57h-46zM686 540l-10 30h13l13-28 12 28h13l-8-31z"/><circle cx="754" cy="479" r="11"/><path d="M742 491h24l9 51h-42zM744 540l-9 30h12l13-27 11 27h13l-7-30z"/></g>
+<rect x="84" y="144" width="8" height="78" fill="#c52c3c"/>
+<text x="116" y="170" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">ASYMMETRICAL SURVIVAL HORROR</text>
+<text x="112" y="258" fill="#f1eee8" font-family="Arial,sans-serif" font-size="67" font-weight="900">THE HUNTING</text>
+<text x="112" y="332" fill="#c52c3c" font-family="Arial,sans-serif" font-size="72" font-weight="900">GROUND</text>
+<text x="116" y="380" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="23" letter-spacing="3">“SOMETHING IS WATCHING.”</text>
+<text x="116" y="424" fill="#f1eee8" font-family="Arial,sans-serif" font-size="23" font-weight="700">ONE HUNTER. FOUR SURVIVORS. EVERY SOUND CAN LIE.</text>
+<rect x="116" y="460" width="420" height="58" rx="6" fill="#c52c3c"/>
+<text x="326" y="497" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700">PLANNED PRICE  $19.99  •  PC</text>
+<text x="60" y="686" fill="#f1eee8" font-family="Arial,sans-serif" font-size="34" font-weight="700">Fear the silence.</text>
+<text x="60" y="735" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="21">Restore power, search abandoned places, and escape while The Mimic steals footsteps</text>
+<text x="60" y="769" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="21">and imitates calls for help. Staying together calms fear; splitting up saves time.</text>
+<text x="60" y="850" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">HOW A MATCH UNFOLDS • CONCEPT FLOW, NOT ACTUAL GAMEPLAY</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="882" width="340" height="166" rx="12" fill="#141d1b" stroke="#53615c"/>
+<text x="84" y="924" fill="#f1eee8" font-size="20" font-weight="700">01 / RESTORE POWER</text><text x="84" y="966" fill="#c6cbc3" font-size="18">Work through generator</text><text x="84" y="994" fill="#c6cbc3" font-size="18">objectives to open the exit.</text>
+<rect x="430" y="882" width="340" height="166" rx="12" fill="#141d1b" stroke="#53615c"/>
+<text x="454" y="924" fill="#f1eee8" font-size="20" font-weight="700">02 / VERIFY THE SOUND</text><text x="454" y="966" fill="#c6cbc3" font-size="18">Check if a footstep or call</text><text x="454" y="994" fill="#c6cbc3" font-size="18">is a Mimic trick.</text>
+<rect x="800" y="882" width="340" height="166" rx="12" fill="#141d1b" stroke="#53615c"/>
+<text x="824" y="924" fill="#f1eee8" font-size="20" font-weight="700">03 / ESCAPE TOGETHER</text><text x="824" y="966" fill="#c6cbc3" font-size="18">Regroup and reach the</text><text x="824" y="994" fill="#c6cbc3" font-size="18">powered gate.</text>
+</g>
+<text x="60" y="1120" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PLANNED LAUNCH FEATURES</text>
+<g font-family="Arial,sans-serif"><rect x="60" y="1150" width="340" height="180" rx="12" fill="#141d1b" stroke="#394342"/><text x="84" y="1194" fill="#f1eee8" font-size="22" font-weight="700">1 vs. 4</text><text x="84" y="1237" fill="#c6cbc3" font-size="18">One player hunts; four</text><text x="84" y="1266" fill="#c6cbc3" font-size="18">survivors work together.</text>
+<rect x="430" y="1150" width="340" height="180" rx="12" fill="#141d1b" stroke="#394342"/><text x="454" y="1194" fill="#f1eee8" font-size="22" font-weight="700">FEAR SYSTEM</text><text x="454" y="1237" fill="#c6cbc3" font-size="18">Fear changes breathing</text><text x="454" y="1266" fill="#c6cbc3" font-size="18">and the risk of being tracked.</text>
+<rect x="800" y="1150" width="340" height="180" rx="12" fill="#141d1b" stroke="#394342"/><text x="824" y="1194" fill="#f1eee8" font-size="22" font-weight="700">DECEPTIVE AUDIO</text><text x="824" y="1237" fill="#c6cbc3" font-size="18">The Mimic imitates sounds</text><text x="824" y="1266" fill="#c6cbc3" font-size="18">and calls for help.</text></g>
+<rect x="60" y="1380" width="1080" height="118" rx="10" fill="#191b19" stroke="#c52c3c"/>
+<text x="84" y="1424" fill="#f1eee8" font-family="Arial,sans-serif" font-size="19" font-weight="700">PRETEND EPIC GAMES STORE LISTING • NOT AVAILABLE FOR PURCHASE</text>
+<text x="84" y="1466" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17">Concept art only; no playable game or gameplay video is included.</text>
+<line x1="60" y1="1550" x2="1140" y2="1550" stroke="#394342" stroke-width="2"/>
+<text x="60" y="1606" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">DEAD SIGNAL INTERACTIVE  •  CONCEPT ONLY  •  NOT A PLAYABLE GAME</text>
+<text x="60" y="1648" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17">Contact placeholder: press@example.invalid</text>
+<text x="60" y="1740" fill="#53615c" font-family="Arial,sans-serif" font-size="15">PRICE: $19.99 ONE-TIME  /  STORE FEE ASSUMPTIONS ARE IN THE BUSINESS PLAN</text>
+</svg>
