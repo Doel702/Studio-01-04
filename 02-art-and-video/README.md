@@ -5,29 +5,29 @@
 **Game:** THE HUNTING GROUND  
 **Slogan:** “Something is watching.”
 
-This folder contains the visual identity, original vector concept illustrations, labeled pretend screens, video shot plan, thumbnails, and sales-material drafts. This is a concept/marketing project only, not a playable game. The SVG art pieces are stylized vector concept illustrations (not finished photorealistic 3D renders).
+This folder contains the visual identity, original vector concept illustrations, labeled concept screens, trailer shot plan, thumbnails, and sales-material concepts. This is a concept/marketing project only, not a playable game. The SVG art pieces are stylized vector concept illustrations (not finished photorealistic 3D renders).
 
 ## Visual direction
-Use realistic 3D survival-horror imagery as the intended final look; concept illustrations follow the palette, silhouette, and atmosphere in [style-sheet.svg](./style-sheet.svg). Palette: Night Black #090C10, Forest Green #1D302B, Weathered Gray #394342, Fog Gray #B9B8A8, Warning Red #C52C3C, Text White #F1EEE8.
+Use realistic 3D survival-horror imagery as the intended final look; concept illustrations follow the palette, silhouettes, and atmosphere in [style-sheet.svg](./style-sheet.svg). Palette: Night Black #090C10, Forest Green #1D302B, Weathered Gray #394342, Fog Gray #B9B8A8, Warning Red #C52C3C, Text White #F1EEE8.
 
 ## Deliverables checklist
 - [x] Chosen visual direction and style sheet
 - [x] Nine original vector concept-art pieces (SVG)
 - [x] Three labeled concept-screen mockups (SVG)
-- [x] Six-shot, 36-second video plan
+- [x] Six-shot, 36-second trailer plan
 - [x] Two thumbnail concepts (SVG)
-- [x] Pretend store page draft (HTML)
+- [x] Pretend store page (HTML) and standalone visual export (SVG)
 - [x] One-page press sheet concept (SVG)
-- [ ] Actual 30–45 second moving MP4 with persistent “AI gameplay concept — not a playable game” label
-- [ ] Classmate feedback and one documented improvement
+- [—] Actual 30–45 second moving MP4 — intentionally omitted at the user's direction; no MP4 is included
+- [ ] Classmate feedback and revision — not recorded; this requires genuine classmate responses, and the original assignment asked for feedback on both the video and store page
 
 ## Files
 Art: art-01-game-logo.svg through art-09-research-facility-background.svg  
 Screens: concept-screen-main-menu.svg, concept-screen-normal-gameplay.svg, concept-screen-tense-moment.svg  
-Video: video-shot-plan.md, video-thumbnail-01.svg, video-thumbnail-02.svg  
-Sales: pretend-store-page.html, one-page-press-sheet.svg
+Video planning: video-shot-plan.md, video-thumbnail-01.svg, video-thumbnail-02.svg  
+Sales: pretend-store-page.html, pretend-store-page.svg, one-page-press-sheet.svg
 
 **Exact required mockup label:** “Game idea — not actual gameplay.”  
-**Exact video label:** “AI gameplay concept — not a playable game.”
+**Exact video label (for any future video):** “AI gameplay concept — not a playable game.”
 
-The video is not exported yet; shot plan is not evidence of an MP4. Classmate testing must be real; feedback has not been fabricated.
+The shot plan is a planning document, not an exported video. The store-page concept explicitly marks its video preview as omitted. Classmate feedback has not been fabricated.
