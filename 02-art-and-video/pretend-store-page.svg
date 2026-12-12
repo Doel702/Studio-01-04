@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1900" viewBox="0 0 1200 1900" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2020" viewBox="0 0 1200 2020" role="img" aria-labelledby="title desc">
 <title id="title">THE HUNTING GROUND — Concept Store Page</title>
-<desc id="desc">A store-page concept for a fictional PC survival horror game by Dead Signal Interactive. The video preview is omitted from this submission.</desc>
+<desc id="desc">A store-page concept for a fictional PC survival horror game by Dead Signal Interactive. Includes a labeled illustrative game flow; no actual gameplay video is included.</desc>
 <defs>
   <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#11191a"/><stop offset="1" stop-color="#090c10"/></linearGradient>
   <linearGradient id="hero" x2="0" y2="1"><stop stop-color="#263831"/><stop offset="1" stop-color="#090c10"/></linearGradient>
@@ -66,12 +66,27 @@
 <text x="828" y="1285" fill="#c6cbc3" font-size="19">Group up to manage fear—or</text>
 <text x="828" y="1316" fill="#c6cbc3" font-size="19">divide tasks to move faster.</text>
 </g>
-<rect x="60" y="1430" width="1080" height="170" rx="12" fill="#0d1313" stroke="#53615c"/>
-<text x="90" y="1476" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PLANNED FEATURES</text>
-<text x="90" y="1525" fill="#f1eee8" font-family="Arial,sans-serif" font-size="21">Fear System • deceptive audio tracking • objectives and escape • hunter abilities</text>
-<text x="90" y="1565" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">Video preview not included in this concept packet.</text>
-<line x1="60" y1="1660" x2="1140" y2="1660" stroke="#394342" stroke-width="2"/>
-<text x="60" y="1712" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">DEAD SIGNAL INTERACTIVE  •  CONCEPT ONLY  •  NOT A PLAYABLE GAME</text>
-<text x="60" y="1755" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17">Press contact placeholder: press@example.invalid</text>
-<text x="60" y="1830" fill="#53615c" font-family="Arial,sans-serif" font-size="15">STORE PAGE VISUAL MOCKUP / PC / SURVIVAL HORROR</text>
+<rect x="60" y="1430" width="1080" height="300" rx="12" fill="#0d1313" stroke="#53615c"/>
+<text x="90" y="1475" fill="#c52c3c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">HOW A MATCH UNFOLDS</text>
+<text x="90" y="1505" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">CONCEPT GAME FLOW — NOT ACTUAL GAMEPLAY</text>
+<g font-family="Arial,sans-serif">
+<rect x="82" y="1525" width="324" height="112" rx="8" fill="#141d1b" stroke="#394342"/>
+<text x="100" y="1558" fill="#f1eee8" font-size="18" font-weight="700">01 / RESTORE POWER</text>
+<text x="100" y="1590" fill="#c6cbc3" font-size="16">Complete generator tasks to</text>
+<text x="100" y="1614" fill="#c6cbc3" font-size="16">open the escape route.</text>
+<rect x="438" y="1525" width="324" height="112" rx="8" fill="#141d1b" stroke="#394342"/>
+<text x="456" y="1558" fill="#f1eee8" font-size="18" font-weight="700">02 / VERIFY THE SOUND</text>
+<text x="456" y="1590" fill="#c6cbc3" font-size="16">Check if footsteps or a call</text>
+<text x="456" y="1614" fill="#c6cbc3" font-size="16">are a Mimic trick.</text>
+<rect x="794" y="1525" width="324" height="112" rx="8" fill="#141d1b" stroke="#394342"/>
+<text x="812" y="1558" fill="#f1eee8" font-size="18" font-weight="700">03 / REACH THE EXIT</text>
+<text x="812" y="1590" fill="#c6cbc3" font-size="16">Regroup and run for the</text>
+<text x="812" y="1614" fill="#c6cbc3" font-size="16">powered gate.</text>
+</g>
+<text x="90" y="1670" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="16">Planned features: Fear System • deceptive audio • objectives and escape</text>
+<text x="90" y="1705" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="16">Video preview not included in this concept packet.</text>
+<line x1="60" y1="1760" x2="1140" y2="1760" stroke="#394342" stroke-width="2"/>
+<text x="60" y="1815" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">DEAD SIGNAL INTERACTIVE  •  CONCEPT ONLY  •  NOT A PLAYABLE GAME</text>
+<text x="60" y="1855" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="17">Press contact placeholder: press@example.invalid</text>
+<text x="60" y="1940" fill="#53615c" font-family="Arial,sans-serif" font-size="15">STORE PAGE VISUAL MOCKUP / PC / SURVIVAL HORROR</text>
 </svg>
