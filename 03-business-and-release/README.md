@@ -27,10 +27,10 @@
 - video-ad-status.md — explains why no video cut is supplied.
 - release-kit.md — announcement draft, publisher email draft, and nine release actions.
 - player-support-kit.md — FAQ, bug form, reply template, rules, first update, accessibility, and minimal-data plan.
-- publisher-challenge.md — one skeptical publisher question is ready for the user's answer.
+- publisher-challenge.md — the user's answer is recorded; the schedule and budget now use a capped prototype milestone before the full production spend.
 
 All numbers are **estimates** for a small PC game production plan, in USD. These are not quotes or commitments. Game scope stays aligned with STUDIO 01: one hunter, four survivors, a small starting map set, fear, deceptive audio, objectives, and escape. Later hunters, cosmetics, ranked play, a huge open world, and destructible environments are outside the initial scope.
 
 ## Turn-in status
 
-The non-video Studio 3 materials are prepared. The 15–20 second video ad is intentionally not produced, so the “four ads” criterion is not fully met. The publisher challenge still needs the user's answer and one resulting improvement before that process item is complete.
+The non-video Studio 3 materials are prepared. The 15–20 second video ad is intentionally not produced, so the “four ads” criterion is not fully met. The publisher challenge answer is recorded and the first-funding weakness is addressed with a stage-gated prototype. The prototype has not yet been run.
