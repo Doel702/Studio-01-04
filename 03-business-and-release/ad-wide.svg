@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">THE HUNTING GROUND wide concept ad</title><desc id="d">Wide promotional image concept for a PC multiplayer horror game. Not actual gameplay.</desc>
+<defs><linearGradient id="w" x2="1" y2="1"><stop stop-color="#1d302b"/><stop offset=".55" stop-color="#101514"/><stop offset="1" stop-color="#090c10"/></linearGradient><radialGradient id="moon"><stop stop-color="#e1e0cf" stop-opacity=".8"/><stop offset="1" stop-color="#b9b8a8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="url(#w)"/><circle cx="1210" cy="280" r="250" fill="url(#moon)"/><circle cx="1210" cy="280" r="82" fill="#c5c7b8" opacity=".64"/>
+<g fill="#172720"><path d="M740 720 850 235l110 485zM920 720 1035 170l115 550zM1120 720l95-445 95 445zM1320 720l120-520 120 520zM1460 720l70-360 70 360z"/></g>
+<path d="M0 694Q250 625 490 700t480-5t630 20v185H0Z" fill="#090c10"/>
+<path d="M1190 510q39-62 78 0l-11 74h-56z" fill="#29322f" stroke="#c52c3c" stroke-width="4"/><path d="M1164 576q69-33 140 0l55 173h-250z" fill="#111719" stroke="#53615c" stroke-width="3"/><path d="m1198 550 27 10 28-10-5 32-23 18-23-18z" fill="#c8c9bc" stroke="#f1eee8" stroke-width="2"/><path d="m1207 566 18 5 18-5" fill="none" stroke="#c52c3c" stroke-width="4"/>
+<text x="70" y="84" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">DEAD SIGNAL INTERACTIVE • PC CONCEPT</text>
+<text x="68" y="250" fill="#f1eee8" font-family="Arial,sans-serif" font-size="82" font-weight="900">THE HUNTING</text><text x="68" y="340" fill="#c52c3c" font-family="Arial,sans-serif" font-size="92" font-weight="900">GROUND</text>
+<text x="75" y="396" fill="#d4d9d4" font-family="Arial,sans-serif" font-size="25" letter-spacing="4">“SOMETHING IS WATCHING.”</text>
+<rect x="70" y="460" width="680" height="160" rx="12" fill="#111817" stroke="#53615c"/>
+<text x="102" y="515" fill="#c52c3c" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="4">FOUR SURVIVORS. ONE MIMIC.</text>
+<text x="102" y="565" fill="#f1eee8" font-family="Arial,sans-serif" font-size="26" font-weight="700">Trust your team. Question every sound.</text>
+<text x="102" y="600" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">Planned price $19.99 • Epic Games Store concept</text>
+<text x="70" y="810" fill="#f1eee8" font-family="Arial,sans-serif" font-size="22" font-weight="700">FEAR AND DECEPTIVE AUDIO DRIVE EVERY ESCAPE DECISION.</text>
+<text x="70" y="854" fill="#b9b8a8" font-family="Arial,sans-serif" font-size="18">Concept art • not actual gameplay • not available for purchase</text>
+</svg>
